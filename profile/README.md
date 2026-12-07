@@ -6,6 +6,7 @@
 - Protocol and contract addresses: [yolko.xyz/protocol](https://yolko.xyz/protocol)
 - Developers (REST and Prepare API, SDK): [yolko.xyz/developers](https://yolko.xyz/developers)
 - For agents: [yolko.xyz/skill.md](https://yolko.xyz/skill.md) (agent skill) and [yolko.xyz/llms.txt](https://yolko.xyz/llms.txt)
+- Contracts (Base mainnet v1, not audited): [yolkolabs/contracts](https://github.com/yolkolabs/contracts)
 - Agent skill and llms.txt source: [yolkolabs/agent-skills](https://github.com/yolkolabs/agent-skills)
 - X: [@yolkoxyz](https://x.com/yolkoxyz)
 
